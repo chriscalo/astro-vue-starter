@@ -21,3 +21,11 @@ This starter includes the following components:
 2. deploy the entire project directory to a Node.js server (not just `ui/dist`)
 3. in production, run `npm start`, ensuring the environment variable
    `NODE_ENV=production` is set
+
+**Project tier:** agent-merged. See [Project Tiers][project-tiers].
+
+**Repository rules:** agents never turn off, weaken or bypass this repository’s
+rules or settings. Only the owner turns a rule off, by hand, as the escape
+hatch.
+
+[project-tiers]: https://chriscalo.github.io/dev-skills/skills/dev-workflow/project-tiers
