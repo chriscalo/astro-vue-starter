@@ -9,10 +9,11 @@ This starter includes the following components:
 
 ## Get started
 
-1. clone this repo
-2. run `npm install`
-3. run `npm start` (optionally, specify a port: `PORT=4000 npm start`)
-4. open [localhost:8080](http://localhost:8080) (or the port you specified)
+1. use Node.js 22.23.4 or later (Astro 7 requires it)
+2. clone this repo
+3. run `npm install`
+4. run `npm start` (optionally, specify a port: `PORT=4000 npm start`)
+5. open [localhost:8080](http://localhost:8080) (or the port you specified)
 
 ## Build and deploy
 

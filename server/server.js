@@ -1,7 +1,6 @@
 const { resolve } = require("path");
 const config = require("config");
 const express = require("express");
-const chalk = require("chalk");
 const { listen } = require("~/util");
 
 const PRODUCTION = process.env.NODE_ENV === "production";
@@ -16,10 +15,7 @@ server.use(apiMiddleware());
 (async function main() {
   const port = config.get("port");
   const { url } = await listen(server, port); 
-  console.log(
-    chalk`${ chalk.bold.inverse.green(" Application ") } server running:`,
-    chalk.green.bold(url),
-  );
+  console.log(`Application server running: ${url}`);
 })();
 
 function loggingMiddleware() {

@@ -1,9 +1,8 @@
 ---
 title: "My Markdown page"
-name: "World"
 ---
 
-# Hello, {frontmatter.name}!
+# Hello, World!
 
 This is my page, written in **Markdown.**
 
