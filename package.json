@@ -26,6 +26,7 @@
     "~": "file:.",
     "2-thenable": "^1.0.0",
     "config": "^3.3.7",
+    "express": "^5.3.0",
     "portfinder": "^1.0.28"
   },
   "devDependencies": {
@@ -35,7 +36,6 @@
     "sass": "^1.49.9"
   },
   "overrides": {
-    "minimist": "^1.2.6",
-    "proxy-addr": "^2.0.8"
+    "minimist": "^1.2.6"
   }
 }
