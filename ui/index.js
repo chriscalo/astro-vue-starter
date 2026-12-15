@@ -9,7 +9,7 @@ const server = express();
 server.use(PRODUCTION ? prodServer() : devServer());
 
 function devServer() {
-  const { getPort, killPort, waitUntilResolved } = require("../util/index.js");
+  const { getPort, killPort, waitUntilResolved } = require("~/util/index.js");
   const server = express();
   const portPromise = getPort(3000);
   
@@ -25,7 +25,7 @@ function devServer() {
 }
 
 function astroServer({ port }) {
-  const { run } = require("../util/index.js");
+  const { run } = require("~/util/index.js");
   console.log("Starting Astro dev server…");
   const astro = run("npx", `astro dev --port=${port}`, { cwd: __dirname });
 }
