@@ -1,5 +1,5 @@
 const { resolve } = require("path");
-const { run } = require("~/util");
+const { run } = require("#/util/index.js");
 
 const PRODUCTION = process.env.NODE_ENV === "production";
 
