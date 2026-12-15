@@ -9,7 +9,7 @@ This starter includes the following components:
 
 ## Get started
 
-1. use Node.js 22.23.4 or later (Astro 7 requires it)
+1. use Node.js 24.14.0 or later
 2. clone this repo
 3. run `npm install`
 4. run `npm start` (optionally, specify a port: `PORT=4000 npm start`)
