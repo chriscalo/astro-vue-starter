@@ -16,7 +16,7 @@
   },
   "license": "MIT",
   "engines": {
-    "node": ">=24.14.0"
+    "node": "^24.14.0 || >=25.4.0"
   },
   "bugs": {
     "url": "https://github.com/chriscalo/astro-vue-starter/issues"
