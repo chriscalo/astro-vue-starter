@@ -1,7 +1,7 @@
 const { resolve } = require("path");
 const config = require("config");
 const express = require("express");
-const { listen } = require("~/util");
+const { listen } = require("#/util/index.js");
 
 const PRODUCTION = process.env.NODE_ENV === "production";
 
@@ -35,12 +35,12 @@ function loggingMiddleware() {
 }
 
 function apiMiddleware() {
-  let apiMiddleware = require("~/api");
+  let apiMiddleware = require("#/api/index.js");
   
   if (!PRODUCTION) {
     const hmr = require("node-hmr");
     hmr(function () {
-      apiMiddleware = require("~/api");
+      apiMiddleware = require("#/api/index.js");
       console.log("[HMR] Reloaded API");
     }, {
       watchDir: resolve(__dirname, "../api"),
@@ -54,7 +54,7 @@ function apiMiddleware() {
 }
 
 function uiMiddleware() {
-  const uiMiddleware = require("~/ui");
+  const uiMiddleware = require("#/ui/index.js");
   return function (req, res, next) {
     uiMiddleware(req, res, next);
   };
